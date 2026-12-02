@@ -1,13 +1,11 @@
-
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
-   <main>
-    
-      
-    
-    
+    <main className="flex min-h-screen w-full justify-center font-inter">
       {children}
-    
-   </main>
+    </main>
   );
 }
