@@ -12,6 +12,7 @@ import { Loader2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Form } from '@/components/ui/form';
 import CustomInput from './CustomInput';
+import PlaidLink from './PlaidLink';
 import { authFormSchema } from '@/lib/utils';
 import { signIn, signUp } from '@/lib/actions/user.actions';
 
@@ -112,7 +113,7 @@ const AuthForm = ({ type }: { type: string }) => {
 
       {user ? (
         <div className="flex flex-col gap-4">
-          {/* <PlaidLink user={user} variant="primary" /> */}
+          <PlaidLink user={user} variant="primary" />
         </div>
       ) : (
         <>

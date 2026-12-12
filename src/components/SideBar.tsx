@@ -5,6 +5,7 @@ import React from 'react'
 import { sidebarLinks } from '@/constants'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
+import Footer from './Footer'
 
 const SideBar = ({ user }: SiderbarProps) => {
   const pathname = usePathname ();
@@ -53,9 +54,8 @@ const SideBar = ({ user }: SiderbarProps) => {
         )
       }
       )}
-      USER
       </nav>
-      USER
+      <Footer user={user} />
     </section>
   )
 }
